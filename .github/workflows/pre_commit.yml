@@ -1,17 +1,21 @@
-name: pre-commit
+name: prek
 on:
   pull_request:
   push:
     branches: [main]
 jobs:
-  pre-commit:
+  prek:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+    - uses: actions/checkout@9f698171ed81b15d1823a05fc7211befd50c8ae0 # v6.0.3
     - name: Setup Pixi
       uses: prefix-dev/setup-pixi@5185adfbffb4bd703da3010310260805d89ebb11 # v0.9.6
       with:
         cache: true
-    - name: Run precommit
+    - name: Install prek
+      uses: taiki-e/install-action@1fd164e96c8641f3801e9139bf5465a45a3bdd27 # prek
+    - name: Run prek
       run: |
-        pipx run pre-commit run -a
+        pixi run prek run --all-files --show-diff-on-failure
+      env:
+        PREK_COLOR: always
