@@ -1,0 +1,24 @@
+{
+  "projectTitle": "flowy",
+  "description": "Modern C++ / Python implementation of the Flowy lava-flow and topography simulation library.",
+  "folders": [
+    "docs",
+    "include",
+    "src",
+    "python"
+  ],
+  "excludeFolders": [
+    ".git",
+    ".pixi",
+    "build",
+    "tests",
+    "__pycache__"
+  ],
+  "excludeFiles": [
+    "pixi.lock"
+  ],
+  "rules": [
+    "Use documented public C++ headers in include/ and Python bindings under python/.",
+    "Build through CMake/Meson/Pixi presets rather than hand-crafted compiler flags."
+  ]
+}
