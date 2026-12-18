@@ -1,5 +1,5 @@
 project('flowy', 'cpp',
-  version : '1.0.0',
+  version : '1.1.0',
   default_options : ['warning_level=3',
                      'cpp_std=c++20',
                      # 'buildtype=debugoptimize', # debug=true, optimize=2
